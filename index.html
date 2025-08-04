@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario para Prestadores de Servicios</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <form action="https://formspree.io/f/xdkdwkaq" method="POST">
+        <fieldset>
+            <legend>Datos Personales</legend>
+            
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" required placeholder="Ej: 1123456789">
+        </fieldset>
+
+        <fieldset>
+            <legend>Información del Servicio</legend>
+
+            <label for="tipo-servicio">Tipo de servicio:</label>
+            <select id="tipo-servicio" name="tipo-servicio" required>
+                <option value="">--Seleccionar--</option>
+                <option value="electricidad">Electricidad</option>
+                <option value="plomeria">Plomería</option>
+                <option value="jardineria">Jardinería</option>
+                <option value="informática">Informática</option>
+            </select>
+
+            <label for="experiencia">Años de experiencia:</label>
+            <input type="number" id="experiencia" name="experiencia" min="0" max="50" required>
+
+            <label for="documentacion">Documentación adicional:</label>
+            <textarea id="documentacion" name="documentacion" rows="4" minlength="20" required></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Mensaje</legend>
+
+            <label for="mensaje">Mensaje adicional:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" minlength="10"></textarea>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
